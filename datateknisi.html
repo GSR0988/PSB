@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Form Survey</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <header class="banner">
+      <div class="banner-content">
+        <img src="img/logo.png" alt="idPlay" class="logo-left" />
+        <img src="img/logo.png" alt="Supercorridor" class="logo-right" />
+      </div>
+    </header>
+
+    <div class="wrapper">
+      <div class="section-title">DATA TEKNISI</div>
+
+      <div class="field-card">
+        <div class="label">NAMA IKR 1 <span>*</span></div>
+        <select id="namaIkr1" required>
+          <option value="" selected disabled>Pilih</option>
+          <option>Teknisi A</option>
+          <option>Teknisi B</option>
+          <option>Teknisi C</option>
+        </select>
+      </div>
+
+      <div class="field-card">
+        <div class="label">NAMA IKR 2 <span>*</span></div>
+        <select id="namaIkr2" required>
+          <option value="" selected disabled>Pilih</option>
+          <option>Teknisi A</option>
+          <option>Teknisi B</option>
+          <option>Teknisi C</option>
+        </select>
+      </div>
+
+      <div class="field-card">
+    <div class="field-label">
+      EMAIL TEKNISI <span>*</span>
+    </div>
+
+    <div class="input-wrapper">
+      <input 
+        type="email" 
+        placeholder="Jawaban Anda" id="email"
+        required
+      />
+    </div>
+  </div>
+
+  
+      <div class="field-card">
+      <div class="field-title">
+        TANGGAL PEMASANGAN <span>*</span>
+      </div>
+      <div class="field-sub">Tanggal</div>
+
+      <div class="input-line">
+        <input type="date" required>
+        <span class="date-icon" id="tanggalPasang">📅</span>
+      </div>
+    </div>
+
+    <!-- JAM MULAI -->
+    <div class="field-card">
+      <div class="field-title">
+        JAM MULAI PEMASANGAN <span>*</span>
+      </div>
+      <div class="field-sub" >Waktu</div>
+
+      <div class="input-line">
+        <input type="time" id="mulaiPasang" required>
+      </div>
+    </div>
+
+    <!-- JAM SELESAI -->
+    <div class="field-card">
+      <div class="field-title">
+        JAM SELESAI PEMASANGAN <span>*</span>
+      </div>
+      <div class="field-sub">Waktu</div>
+
+      <div class="input-line">
+        <input type="time" id="selesaiPasang" required>
+      </div>
+    </div>
+
+
+
+
+<div class="d-grid gap-2">
+            <button
+              type="submit"
+              class="btn btn-primary btn-submit"
+              href="evidence.html"
+            >
+              <i class="bi bi-save me-2"></i>Simpan Data
+            </button>
+          </div>
+
+
+
+
+
+        <!-- ///// -->
+      </div>
+    </div>
+  </body>
+</html>

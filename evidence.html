@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+     <meta charset="UTF-8" />
+    <title>Form Survey</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+  <body>
+
+    <header class="banner">
+      <div class="banner-content">
+        <img src="img/logo.png" alt="idPlay" class="logo-left" />
+        <img src="img/logo.png" alt="Supercorridor" class="logo-right" />
+      </div>
+    </header>
+
+    <div class="form-wrapper">
+      <!-- HEADER -->
+      <div class="section-header">EVIDENCE</div>
+
+      <!-- FOTO ONU -->
+      <div class="field-card">
+        <div class="field-title">
+          FOTO ONU ( MAC ADDRESS & SERIAL NUMBER ) <span>*</span>
+        </div>
+
+        <div class="field-desc">Upload 1 file yang didukung. Maks 10 MB.</div>
+
+        <div class="upload-wrapper">
+          <label class="upload-btn">
+            ⬆️ Tambahkan file
+            <input
+              type="file"
+              accept="image/*"
+              required
+              data-label ="Foto Onu"
+              onchange="showFileName(this, 'onuFileName')"
+            />
+          </label>
+
+          <div id="onuFileName" class="file-name"></div>
+        </div>
+      </div>
+
+      <!-- FOTO LABEL ODP -->
+      <div class="field-card">
+        <div class="field-title">FOTO LABEL ODP <span>*</span></div>
+
+        <div class="field-desc">Upload 1 file yang didukung. Maks 10 MB.</div>
+
+        <div class="upload-wrapper">
+          <label class="upload-btn">
+            ⬆️ Tambahkan file
+            <input
+              type="file"
+              accept="image/*"
+              required
+              data-label = "Foto Kode ODP"
+              onchange="showFileName(this, 'odpFileName')"
+            />
+          </label>
+
+          <div id="odpFileName" class="file-name"></div>
+        </div>
+      </div>
+
+       <!-- Foto Label Port di ODP -->
+<div class="field-card">
+        <div class="field-title">FOTO LABEL PORT ODP <span>*</span></div>
+
+        <div class="field-desc">Upload 1 file yang didukung. Maks 10 MB.</div>
+
+        <div class="upload-wrapper">
+          <label class="upload-btn">
+            ⬆️ Tambahkan file
+            <input
+              type="file"
+              accept="image/*"
+              required
+              data-label = "Foto Port di ODP"
+              onchange="showFileName(this, 'portFileName')"
+            />
+          </label>
+
+          <div id="portFileName" class="file-name"></div>
+        </div> 
+        </div>
+
+
+
+            <!-- FOTO RUMAH PELANGGAN  -->
+
+<div class="field-card">
+        <div class="field-title">Foto Rumah Pelanggan <span>*</span></div>
+
+        <div class="field-desc">Upload 1 file yang didukung. Maks 10 MB.</div>
+
+        <div class="upload-wrapper">
+          <label class="upload-btn">
+            ⬆️ Tambahkan file
+            <input
+              type="file"
+              accept="image/*"
+              required
+              data-label =" Foto Rumah Customer"
+              onchange="showFileName(this, 'rumahFileName')"
+            />
+          </label>
+
+          <div id="rumahFileName" class="file-name"></div>
+        </div>
+         </div>
+
+
+  
+
+        <!-- Foto Redaman di ODP -->
+<div class="field-card">
+        <div class="field-title">FOTO REDAMAN ODP<span>*</span></div>
+
+        <div class="field-desc">Upload 1 file yang didukung. Maks 10 MB.</div>
+
+        <div class="upload-wrapper">
+          <label class="upload-btn">
+            ⬆️ Tambahkan file
+            <input
+              type="file"
+              accept="image/*"
+              required
+              data-label = "Foto Redadaman di ODP"
+              onchange="showFileName(this, 'redamanOdpFileName')"
+            />
+          </label>
+
+          <div id="redamanOdpFileName" class="file-name"></div>
+        </div>
+         </div>
+
+
+
+        <!-- FOTO REDAMAN DI CUSTOMER -->
+         
+<div class="field-card">
+        <div class="field-title">FOTO REDAMAN DI CUSTOMER <span>*</span></div>
+
+        <div class="field-desc">Upload 1 file yang didukung. Maks 10 MB.</div>
+
+        <div class="upload-wrapper">
+          <label class="upload-btn">
+            ⬆️ Tambahkan file
+            <input
+              type="file"
+              accept="image/*"
+              required
+              data-label = "Foto Redaman Customer"
+              onchange="showFileName(this, 'readamanCustomerFileName')"
+            />
+          </label>
+
+          <div id="redamanCustomerFileName" class="file-name"></div>
+        </div>
+ </div>
+
+ <!-- FOTO SPEEDTEST -->
+         
+<div class="field-card">
+        <div class="field-title">SPEEDTEST <span>*</span></div>
+
+        <div class="field-desc">Upload 1 file yang didukung. Maks 10 MB.</div>
+
+        <div class="upload-wrapper">
+          <label class="upload-btn">
+            ⬆️ Tambahkan file
+            <input
+              type="file"
+              accept="image/*"
+              required
+              data-label = "Foto SPEEDTEST"
+              onchange="showFileName(this, 'speedtestFileName')"
+            />
+          </label>
+
+          <div id="speedtestFileName" class="file-name"></div>
+        </div>
+ </div>
+
+
+        <!-- Material -->
+
+        
+<div class="field-card">
+        <div class="field-title">Material <span>*</span></div>
+
+        <div class="field-desc">Upload 1 file yang didukung. Maks 10 MB.</div>
+
+        <div class="upload-wrapper">
+          <label class="upload-btn">
+            ⬆️ Tambahkan file
+            <input
+              type="file"
+              accept="image/*"
+              required 
+              data-label = "Foto  Material"
+              onchange="showFileName(this, 'materialFileName')"
+            />
+          </label>
+
+          <div id="materialFileName" class="file-name"></div>
+        </div>
+    </div>
+
+    <div class="d-grid gap-2">
+            <button
+              type="submit"
+              class="btn btn-primary btn-submit"
+              href="username.html"
+            >
+              <i class="bi bi-save me-2"></i>Simpan Data
+            </button>
+          </div>
+
+
+
+     
+    
+
+    <script>
+      function showFileName(input, targetId) {
+        if (input.files.length > 0) {
+          document.getElementById(targetId).innerText = input.files[0].name;
+        }
+      }
+    </script>
+  </body>
+</html>
